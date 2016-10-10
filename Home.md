@@ -5,6 +5,6 @@ As part of our work enabling OpenHPC I needed a small, cheap, testbed cluster fo
 I figure this configuration might be useful for others, so I'm going to document the materials, configuration and scripts in this repository.  As I get time/materials I'll also document building a slightly larger configuration out of A57 or A72s (named Big) and a proper server based configuration (named Enterprise).
 
 Configurations:
-* little
+* [little](https://github.com/arm-hpc/box/wiki/little-ARM-HPC-Lab-in-a-Box)
 * Big (TBD)
 * Enterprise (TBD)
